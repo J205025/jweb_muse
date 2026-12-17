@@ -1,0 +1,11 @@
+<template>
+  <TwStockWatchBoard
+    title="類股-台積電"
+    api-endpoint="/users/me/grup5"
+    add-button-text="加入股票"
+    category-group="sectors"
+    :show-add-to-observe="true"
+    :show-add-to-favorite="true"
+    :show-export-import="false"
+  />
+</template>

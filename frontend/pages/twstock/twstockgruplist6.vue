@@ -1,0 +1,11 @@
+<template>
+  <TwStockWatchBoard
+    title="類股-低軌衛星"
+    api-endpoint="/users/me/grup6"
+    add-button-text="加入股票"
+    category-group="sectors"
+    :show-add-to-observe="true"
+    :show-add-to-favorite="true"
+    :show-export-import="false"
+  />
+</template>

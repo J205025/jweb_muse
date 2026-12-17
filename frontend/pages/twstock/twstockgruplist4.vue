@@ -1,0 +1,11 @@
+<template>
+  <TwStockWatchBoard
+    title="類股-輝達供應商"
+    api-endpoint="/users/me/grup4"
+    add-button-text="加入股票"
+    category-group="sectors"
+    :show-add-to-observe="true"
+    :show-add-to-favorite="true"
+    :show-export-import="false"
+  />
+</template>

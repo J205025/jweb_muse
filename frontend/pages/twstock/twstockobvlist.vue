@@ -1,0 +1,10 @@
+<template>
+  <TwStockWatchBoard
+    title="觀察股清單"
+    api-endpoint="/users/me/observe"
+    add-button-text="加入觀察股"
+    :show-add-to-observe="false"
+    :show-add-to-favorite="true"
+    :show-export-import="true"
+  />
+</template>

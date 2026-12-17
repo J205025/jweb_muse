@@ -1,0 +1,11 @@
+<template>
+  <TwStockWatchBoard
+    title="類股-功率元件"
+    api-endpoint="/users/me/grup7"
+    add-button-text="加入股票"
+    category-group="sectors"
+    :show-add-to-observe="true"
+    :show-add-to-favorite="true"
+    :show-export-import="false"
+  />
+</template>
